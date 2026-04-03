@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sărbătoarea Junilor - Brașov</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body { margin: 0; background-color: #fdfcf8; font-family: 'Inter', sans-serif; color: #333; overflow-x: hidden; }
+        header { padding: 40px; border-bottom: 1px solid #eee; text-align: center; }
+        h1 { font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 10px; color: #1a1a1a; }
+        .progress-container { position: fixed; top: 0; width: 100%; height: 6px; background: #eee; z-index: 100; }
+        .progress-bar { height: 100%; background: #b89356; width: 0%; transition: width 0.2s; }
+        .slide { min-height: 80vh; padding: 60px 20px; max-width: 800px; margin: 0 auto; border-bottom: 1px solid #f0efeb; display: flex; flex-direction: column; justify-content: center; }
+        .highlight { color: #b89356; font-weight: bold; }
+        .cete-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
+        .ceata-card { background: white; padding: 15px; border-left: 4px solid #b89356; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+    </style>
+</head>
+<body>
+
+<div class="progress-container"><div class="progress-bar" id="myBar"></div></div>
+
+<header>
+    <h1>Sărbătoarea Junilor</h1>
+    <p><em>„Stăpânii de o zi ai Cetății” — Șcheii Brașovului</em></p>
+</header>
+
+<section class="slide">
+    <h2>🌼 Introducere</h2>
+    <p>Sărbătoarea Junilor este o tradiție specifică Șcheilor Brașovului, celebrată anual în prima duminică după Paște, numită și <span class="highlight">„Duminica Tomii”</span>. Ea marchează renașterea naturii, dar și continuitatea comunității românești din zonă.</p>
+</section>
+
+<section class="slide">
+    <h2>🏰 Contextul istoric</h2>
+    <p>În Evul Mediu, românii din Șchei intrau călare prin <strong>Poarta Șchei</strong>, simbolizând cucerirea simbolică a cetății. Acest gest reprezenta afirmarea identității și libertății.</p>
+</section>
+
+<section class="slide">
+    <h2>👥 Cele 7 cete de Juni</h2>
+    <div class="cete-grid">
+        <div class="ceata-card"><strong>Junii Tineri</strong><br><small>Băieți necăsătoriți</small></div>
+        <div class="ceata-card"><strong>Junii Bătrâni</strong><br><small>Liderii și păstrătorii</small></div>
+        <div class="ceata-card"><strong>Junii Albiori</strong><br><small>Eleganță în alb</small></div>
+        <div class="ceata-card"><strong>Curcanii & Dorobanții</strong><br><small>Uniforme militare</small></div>
+    </div>
+</section>
+
+<script>
+    window.onscroll = function() {
+        var winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+        var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        var scrolled = (winScroll / height) * 100;
+        document.getElementById("myBar").style.width = scrolled + "%";
+    };
+</script>
+
+</body>
+</html>
